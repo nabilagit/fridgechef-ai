@@ -1,0 +1,9 @@
+
+{
+  "name": "FridgeChef AI",
+  "description": "A smart culinary assistant that analyzes your fridge ingredients via AI to suggest recipes, manage shopping lists, and guide you through cooking with hands-free voice support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
